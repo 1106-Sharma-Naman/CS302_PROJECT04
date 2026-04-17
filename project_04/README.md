@@ -1,9 +1,9 @@
 # Project 4: OS Priority Scheduler
-**Author:** Naman Sharma
+**By:** Naman Sharma
 **Course:** CS 302 — Data Structures
-**Date:** Spring 2026
+**Date:** 04/17/2025
 
----
+
 
 ## Item Types
 
@@ -13,7 +13,7 @@
 | `NetworkPacket` | Router queue | 1 = background traffic, 10 = real-time critical signal |
 | `PrintJob` | Print spooler | 1 = bulk/low-urgency job, 10 = deadline-critical document |
 
----
+
 
 ## Build Instructions
 
@@ -23,7 +23,7 @@ make run    # Build and run
 make clean  # Remove compiled files
 ```
 
----
+
 
 ## Sample Output
 

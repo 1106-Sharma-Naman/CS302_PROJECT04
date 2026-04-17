@@ -102,17 +102,16 @@ while (i < count)
 - Applying `const` correctly prevents bugs and clearly signals intent to the caller
 
 ```cpp
-// Not Good:
+// Not Good TO HAVE:
 class Cargo {
-    string getType();           // Looks like it might modify the object
-    void print(Cargo& c);       // Looks like it might modify c
+    string getType();           // MIGHT MODIFY THE OBJECT
+    void print(Cargo& c);       // LOOKS LIKE MIGHT MODIFY c
 };
 
 // GOOD:
 class Cargo {
-    string getType() const;         // Clearly read-only
-    void print(const Cargo& c);     // Clearly c is not modified
-};
+    string getType() const;         
+    void print(const Cargo& c);     
 ```
 
 ---
@@ -149,7 +148,7 @@ The guard name should match the filename in `ALL_CAPS` with `_H` appended:
 ## Summary
 
 | # | Standard | One-Line Rule |
-|---|---|---|
+
 | 1 | Naming | Classes `PascalCase`, functions/variables `camelCase`, constants `ALL_CAPS` |
 | 2 | Bracing | Always `{}`, braces on own lines, consistent indentation |
 | 3 | Comments | Header comments on classes and methods; explain *why* not *what* |
